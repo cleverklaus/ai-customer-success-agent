@@ -1,6 +1,13 @@
 # ai-customer-success-agent
 AI-powered Customer Success workflow with knowledge grounding, automated ticket classification, human-in-the-loop escalation and performance evaluation.
 # AI Customer Success Operations Agent
+## Workflow Architecture
+
+![n8n Workflow](screenshots/workflow.png)
+
+## Evaluation Results
+
+![KPI Dashboard](screenshots/kpi_dashboard.png)
 
 An AI-powered Customer Success automation workflow combining LLM reasoning, internal knowledge grounding, deterministic business rules, human oversight and performance evaluation.
 
